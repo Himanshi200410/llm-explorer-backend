@@ -1,0 +1,37 @@
+# =================================================================
+# APPLICATION PROPERTIES TEMPLATE
+# =================================================================
+# Copy the values from this file to application.properties or set as environment variables
+# DO NOT commit application.properties with actual secrets!
+
+# =================================================================
+# DATABASE CONFIGURATION
+# =================================================================
+spring.datasource.url=jdbc:mysql://localhost:3306/llm_explorer_db?useSSL=false&serverTimezone=UTC
+spring.datasource.username=root
+spring.datasource.password=YOUR_MYSQL_PASSWORD_HERE
+
+# =================================================================
+# JPA / HIBERNATE CONFIGURATION
+# =================================================================
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.database-platform=org.hibernate.dialect.MySQL8Dialect
+spring.jpa.show-sql=true
+
+# =================================================================
+# EXTERNAL API KEYS
+# =================================================================
+# Add your secret API keys here.
+api.gemini.key=YOUR_GEMINI_API_KEY
+api.cohere.key=YOUR_COHERE_API_KEY
+api.openrouter.key=YOUR_OPENROUTER_API_KEY
+
+# =================================================================
+# HOW TO USE:
+# =================================================================
+# Option 1: Set environment variables in IntelliJ
+#   - Run → Edit Configurations → Environment Variables
+#   - Add: DATABASE_URL, DB_USERNAME, DB_PASSWORD, GEMINI_API_KEY, etc.
+#
+# Option 2: For deployment (Render/Railway/Heroku)
+#   - Add environment variables in the deployment platform dashboard_API_KEY
